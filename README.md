@@ -51,3 +51,5 @@ Dash
 dash-bootstrap-components
 yfinance
 pandas
+
+<img width="2406" height="693" alt="image" src="https://github.com/user-attachments/assets/476be77e-df35-4ccb-b5fb-57b84b7bc504" />
