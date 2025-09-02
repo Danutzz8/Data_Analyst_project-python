@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+yfinance
+dash
+dash-bootstrap-components
+plotly
